@@ -1,0 +1,121 @@
+part,pin,name,side,note
+"Clock, 100 MHz",H16,clk,FPGA,Board clock
+Pmod JA1N,F17,ja1n,FPGA,Name as in RealDigital code
+Pmod JA2P,G19,ja2p,FPGA,Name as in RealDigital code
+Pmod JA2N,G20,ja2n,FPGA,Name as in RealDigital code
+Pmod JA3P,E18,ja3p,FPGA,Name as in RealDigital code
+Pmod JA3N,E19,ja3n,FPGA,Name as in RealDigital code
+Pmod JA4P,E17,ja4p,FPGA,Name as in RealDigital code
+Pmod JA4N,D18,ja4n,FPGA,Name as in RealDigital code
+Pmod JB1P,D19,jb1p,FPGA,Name as in RealDigital code
+Pmod JB1N,D20,jb1n,FPGA,Name as in RealDigital code
+Pmod JB2P,F19,jb2p,FPGA,Name as in RealDigital code
+Pmod JB2N,F20,jb2n,FPGA,Name as in RealDigital code
+Pmod JB3P,C20,jb3p,FPGA,Name as in RealDigital code
+Pmod JB3N,B20,jb3n,FPGA,Name as in RealDigital code
+Pmod JB4P,B19,jb4p,FPGA,Name as in RealDigital code
+Pmod JB4N,A20,jb4n,FPGA,Name as in RealDigital code
+Pmod JC1,V15,jc1,FPGA,Name as in RealDigital code
+Pmod JC2,W15,jc2,FPGA,Name as in RealDigital code
+Pmod JC3,V16,jc3,FPGA,Name as in RealDigital code
+Pmod JC4,T16,jc4,FPGA,Name as in RealDigital code
+Pmod JC7,M19,jc7,FPGA,Name as in RealDigital code
+Pmod JC8,G14,jc8,FPGA,Name as in RealDigital code
+Pmod JC9,G17,jc9,FPGA,Name as in RealDigital code
+Pmod JC10,G15,jc10,FPGA,Name as in RealDigital code
+Motion sensor: clock,H20,gyro_spc,FPGA,LSM9DS1
+Motion sensor: data to sensor,J19,gyro_sdi,FPGA,LSM9DS1
+Motion sensor: data from accelerometer and gyroscope,J20,gyro_sdo_ag,FPGA,LSM9DS1
+Motion sensor: data from magnetometer,L17,gyro_sdo_m,FPGA,LSM9DS1
+Motion sensor: select accelerometer and gyroscope,K17,gyro_ss_ag,FPGA,LSM9DS1
+Motion sensor: select magnetometer,K16,gyro_ss_m,FPGA,LSM9DS1
+Motion sensor: magnetometer data ready,L20,gyro_drdy_m,FPGA,LSM9DS1
+Motion sensor: accelerometer and gyroscope interrupt,M20,gyro_int1_ag,FPGA,LSM9DS1
+Motion sensor: magnetometer interrupt,L19,gyro_int_m,FPGA,LSM9DS1
+Motion sensor: data enable,J14,imu_den,FPGA,
+Audio out left,G18,audio_l,FPGA,
+Pmod JA1P,F16,ja1p,FPGA,"RealDigital code also calls it the right speaker, but the headphone plug is not connected to it"
+Microphone data,L14,mic_data,FPGA,
+Microphone clock,N15,mic_clk,FPGA,
+"Wi-Fi module serial link 2, receive",U14,esp_rxd,FPGA,ESP32; name from the FPGA side
+"Wi-Fi module serial link 2, send",U15,esp_txd,FPGA,ESP32; name from the FPGA side
+Switch SW0,R17,sw[0],FPGA,
+Switch SW1,U20,sw[1],FPGA,
+Switch SW2,R16,sw[2],FPGA,
+Switch SW3,N16,sw[3],FPGA,
+Switch SW4,R14,sw[4],FPGA,
+Switch SW5,P14,sw[5],FPGA,
+Switch SW6,L15,sw[6],FPGA,
+Switch SW7,M15,sw[7],FPGA,
+Switch SW8,T10,sw[8],FPGA,
+Switch SW9,T12,sw[9],FPGA,
+Switch SW10,T11,sw[10],FPGA,
+Switch SW11,T14,sw[11],FPGA,
+Button BTN0,W14,btn[0],FPGA,
+Button BTN1,W13,btn[1],FPGA,
+Button BTN2,P15,btn[2],FPGA,
+Button BTN3,M14,btn[3],FPGA,
+LED LD0,N20,led[0],FPGA,
+LED LD1,P20,led[1],FPGA,
+LED LD2,R19,led[2],FPGA,
+LED LD3,T20,led[3],FPGA,
+LED LD4,T19,led[4],FPGA,
+LED LD5,U13,led[5],FPGA,
+LED LD6,V20,led[6],FPGA,
+LED LD7,W20,led[7],FPGA,
+LED LD8,W19,led[8],FPGA,
+LED LD9,Y19,led[9],FPGA,
+Colour LED LD11 red,Y14,ld11_r,FPGA,
+Colour LED LD11 green,Y16,ld11_g,FPGA,
+Colour LED LD11 blue,Y17,ld11_b,FPGA,
+Colour LED LD10 red,W18,ld10_r,FPGA,
+Colour LED LD10 green,W16,ld10_g,FPGA,
+Colour LED LD10 blue,Y18,ld10_b,FPGA,
+Display digit 0,K19,seg_an[0],FPGA,
+Display digit 1,H17,seg_an[1],FPGA,
+Display digit 2,M18,seg_an[2],FPGA,
+Display digit 3,L16,seg_an[3],FPGA,
+Display segment A,K14,seg[0],FPGA,
+Display segment B,H15,seg[1],FPGA,
+Display segment C,J18,seg[2],FPGA,
+Display segment D,J15,seg[3],FPGA,
+Display segment E,M17,seg[4],FPGA,
+Display segment F,J16,seg[5],FPGA,
+Display segment G,H18,seg[6],FPGA,
+Display decimal point,K18,seg_dp,FPGA,
+HDMI clock -,U19,hdmi_clk_n,FPGA,TMDS_33
+HDMI clock +,U18,hdmi_clk_p,FPGA,TMDS_33
+HDMI data 0 -,V18,hdmi_d_n[0],FPGA,TMDS_33
+HDMI data 0 +,V17,hdmi_d_p[0],FPGA,TMDS_33
+HDMI data 1 -,P18,hdmi_d_n[1],FPGA,TMDS_33
+HDMI data 1 +,N17,hdmi_d_p[1],FPGA,TMDS_33
+HDMI data 2 -,P19,hdmi_d_n[2],FPGA,TMDS_33
+HDMI data 2 +,N18,hdmi_d_p[2],FPGA,TMDS_33
+HDMI plug detect,P16,hdmi_hpd,FPGA,
+HDMI I2C clock,T17,hdmi_scl,FPGA,
+HDMI I2C data,R18,hdmi_sda,FPGA,
+Thumbwheel analog +,K9,vp,FPGA,Potentiometer; analog input
+Thumbwheel analog -,L10,vn,FPGA,Potentiometer; analog input
+Servo 1,U12,servo[0],FPGA,
+Servo 2,V12,servo[1],FPGA,
+Servo 3,T15,servo[2],FPGA,
+Servo 4,V13,servo[3],FPGA,
+Colour LED LD8 red,MIO 17,,Processor,
+Colour LED LD8 green,MIO 18,,Processor,
+Colour LED LD8 blue,MIO 16,,Processor,
+Button BTN4,MIO 50,,Processor,
+Button BTN5,MIO 51,,Processor,
+Temperature sensor SCL,MIO 20,,Processor,"LM75B, I2C1, address 0x48"
+Temperature sensor SDA,MIO 21,,Processor,"LM75B, I2C1, address 0x48"
+Temperature alarm,MIO 24,,Processor,
+"USB messages, board to computer",MIO 48,,Processor,"UART 1, 115200"
+"USB messages, computer to board",MIO 49,,Processor,"UART 1, 115200"
+Flash (QSPI),"MIO 1-6, 8",,Processor,
+microSD card,MIO 40-45,,Processor,SD 0
+microSD card detect,MIO 47,,Processor,
+Wi-Fi module serial,MIO 14-15,,Processor,"ESP32, UART 0"
+Wi-Fi module SPI,MIO 10-13,,Processor,"ESP32, SPI 1"
+Wi-Fi module enable,MIO 26,,Processor,ESP32
+Wi-Fi module boot mode,MIO 25,,Processor,ESP32
+USB host port,MIO 28-39,,Processor,USB 0
+USB host reset,MIO 46,,Processor,

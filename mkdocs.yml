@@ -1,0 +1,117 @@
+site_name: Learn the Blackboard
+site_description: Guides and reference for the RealDigital Blackboard rev D
+site_url: https://3dwonderguy.github.io/First-FPGA/
+repo_url: https://github.com/3dWonderGuy/First-FPGA
+repo_name: 3dWonderGuy/First-FPGA
+exclude_docs: |
+theme:
+  name: material
+  font: false
+  features: [navigation.tabs, navigation.top, navigation.footer, search.highlight, search.suggest, content.code.copy, toc.follow]
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle: {icon: material/weather-sunny, name: Light mode}
+plugins: [search]
+extra_css: [js/extra.css]
+extra_javascript: [js/pin-filter.js]
+markdown_extensions:
+  - admonition
+  - tables
+  - toc: {permalink: true}
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.snippets: {base_path: [.], check_paths: true}
+validation:
+  links: {not_found: warn, anchors: warn}
+nav:
+  - Home: index.md
+  - Get to know the software:
+      - "Part I: The big picture": software/1-big-picture.md
+      - "Part II: The Vitis window": software/2-vitis.md
+      - "Part II a: Vitis, button by button": software/2a-vitis-buttons.md
+      - "Part III: The Vivado window": software/3-vivado.md
+      - "Part III a: Vivado, button by button": software/3a-buttons.md
+      - "Part III b: The simulator": software/3b-simulator.md
+      - "Part III c: The chip and the board": software/3c-chip-and-board.md
+      - "Part IV: Inside the ZYNQ block": software/4-zynq-block.md
+      - "Part V: Did my build work?": software/5-after-the-build.md
+  - Projects:
+      - guides.md
+      - C:
+          - "C1: Buttons and a colour LED": c/01_buttons/README.md
+          - "C2: Talk to the board": c/02_keyboard.md
+          - "C3: Temperature": c/03_temperature.md
+          - "C4: Thumbwheel": c/04_thumbwheel.md
+          - "C5: Two things at once": c/05_timer.md
+          - "C6: Reaction game": c/06_reaction.md
+          - "C7: Remember a number": c/07_save.md
+          - "C8: Switches and the display": c/08_switches.md
+          - "C9: Digital level": c/09_level.md
+          - "C10: Mix any colour": c/10_colour.md
+          - "C11: Wi-Fi scanner": c/11_scanner.md
+          - "C12: Messages from your phone": c/12_bluetooth.md
+          - "C13: Sound meter": c/13_sound.md
+          - "C14: A picture on a screen": c/14_hdmi.md
+          - "C15: Temperature logger": c/15_logger.md
+          - "C16: Music": c/16_music.md
+          - "C17: Servo": c/17_servo.md
+          - "C18: Pmod connectors": c/18_pmod.md
+          - "C19: Gyroscope": c/19_gyro.md
+          - "Full first project": gui_guide/README.md
+          - "Quick guide: ten LEDs": quick_guide/README.md
+      - Verilog:
+          - "V1: Switches to LEDs": verilog/01_switches.md
+          - "V2: Logic with switches": verilog/02_gates.md
+          - "V3: The adder": verilog/03_adder.md
+          - "V4: A blinking light": verilog/04_blink.md
+          - "V5: A button that counts": verilog/05_button.md
+          - "V6: Numbers on the display": verilog/06_display.md
+          - "V7: The combination lock": verilog/07_lock.md
+          - "V8: The reaction game": verilog/08_reaction.md
+          - "V9: Fading lights": verilog/09_fade.md
+          - "V10: The recorder": verilog/10_recorder.md
+          - "V11: Pong on a monitor": verilog/11_pong.md
+          - "V12: Your own photo": verilog/12_photo.md
+          - "V13: Record your voice": verilog/13_voice.md
+      - Verilog and C together:
+          - "VC1: The FPGA joins the race": together/01_race.md
+          - "VC2: Flappy Bird": together/02_flappy.md
+          - "Build Flappy Bird 1: the picture": together/02a_picture.md
+          - "Build Flappy Bird 2: the wiring": together/02b_wiring.md
+          - "Build Flappy Bird 3: the game": together/02c_game.md
+      - Draw circuits:
+          - "D1: An adder from five gates": drawing/01_adder.md
+          - "D2: Your own block, used four times": drawing/02_adder4.md
+          - "D3: A clock from finished blocks": drawing/03_clock.md
+          - "D4: A light show from memory": drawing/04_show.md
+      - Circuits:
+          - "The starter circuit": starter/README.md
+          - "Circuit logic (Verilog)": guide3_logic/README.md
+          - "Drawing a circuit": guide4_drawing/README.md
+          - "Circuit and C together": guide5_circuit_and_c/README.md
+      - Assembly:
+          - "Set up assembly, click by click": assembly/00_setup.md
+          - "A1: Add two numbers": assembly/01_add.md
+          - "A2: Decide and repeat": assembly/02_count.md
+          - "A3: Functions and the stack": assembly/03_functions.md
+          - "A4: A race against the compiler": assembly/04_compiler.md
+          - "Six LEDs": guide6_assembly/README.md
+  - Keep a program: store/index.md
+  - Look it up:
+      - Find a pin: reference/pins.md
+      - Every part on the board: board_parts.md
+      - Your building blocks: reference/blocks.md
+      - Verilog cheat sheet: reference/verilog-cheatsheet.md
+      - C cheat sheet: reference/c-cheatsheet.md
+      - Assembly cheat sheet: reference/assembly-cheatsheet.md
+      - Fix a problem: reference/problems.md

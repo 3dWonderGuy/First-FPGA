@@ -1,0 +1,13 @@
+build/
+.Xil/
+*.jou
+*.log
+flash_backup/
+site/
+
+# Files that programs write by themselves. They hold the username, paths and system details
+*.str
+*.logfile
+*.pb
+*.lic
+hs_err_*
